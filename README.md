@@ -16,7 +16,7 @@ This does mean no updates for a while, but I promise that I won't abandon PolyMS
 > [!NOTE]
 > If you are hosting your own instance of PolyMSNP, please let me know!
 
-As of right now, there are **2** websites hosting this server:
+As of right now, there is **1** website hosting a PolyMSNP server:
 - https://msn.rawrr.dev (24/7, updates weekly per cronjob)
 
 Even so, it is highly recommended to host PolyMSNP yourself!
