@@ -167,16 +167,16 @@
 
     var configuredServices = {
         crosstalk: {
-            server: 'ms.msgrsvcs.ctsrv.gay',
+            server: 'ms.msgrsvcs.ctsrv.xyz',
             port: 1863,
-            nexus: 'pp.login.ugnet.gay',
-            config: 'config.login.ugnet.gay'
+            nexus: 'pp.login.ugnet.xyz',
+            config: 'conf.msgrsvcs.ctsrv.xyz'
         },
         crosstalk_nodispatch: {
-            server: 'ms.msgrsvcs.ctsrv.gay',
+            server: 'ms.msgrsvcs.ctsrv.xyz',
             port: 1864,
-            nexus: 'pp.login.ugnet.gay',
-            config: 'config.login.ugnet.gay'
+            nexus: 'pp.login.ugnet.xyz',
+            config: 'conf.msgrsvcs.ctsrv.xyz'
         },
         legacy: {
             server: 'messenger.hotmail.com',
